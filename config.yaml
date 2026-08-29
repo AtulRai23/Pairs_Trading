@@ -1,0 +1,9 @@
+data_dir: data
+lookback: 60
+entry_z: 2.0
+exit_z: 0.5
+stop_z: 3.5
+transaction_cost: 0.0005
+capital: 100000
+min_correlation: 0.75
+cointegration_pvalue: 0.05
